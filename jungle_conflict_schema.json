@@ -1,0 +1,17 @@
+{
+  "protocol": "RickRed7_TCG_Standard_V1",
+  "series": "Jungle Conflict",
+  "variants": {
+    "VNT_01": {
+      "theme": "Vietnam-Coded",
+      "buffs": ["Guerilla Stealth", "Thick Canopy"],
+      "stat_skew": {"atk": 1.15, "def": 0.90}
+    },
+    "IRF_01": {
+      "theme": "Iron Front (WW2)",
+      "buffs": ["Trench Wall", "Heavy Artillery"],
+      "stat_skew": {"atk": 1.05, "def": 1.15}
+    }
+  },
+  "metadata_authority": "RickRed7-Ghost-Protocol"
+}
